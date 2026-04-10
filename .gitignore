@@ -1,0 +1,15 @@
+```
+# Build artifacts
+build/
+dist/
+
+# PyInstaller files
+*.spec
+*.pkg
+*.toc
+*.pyz
+*.pyz.*
+warn-*.txt
+xref-*.html
+base_library.zip
+```
